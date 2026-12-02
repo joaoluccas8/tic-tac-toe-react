@@ -1,16 +1,37 @@
-# React + Vite
+# Jogo da Velha — Matrix
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido como atividade acadêmica da AV2, utilizando React.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O jogo permite que dois jogadores disputem uma partida de Jogo da Velha, utilizando X e O.
 
-## React Compiler
+O sistema identifica automaticamente o vencedor ou quando ocorre um empate. Também possui um botão para iniciar uma nova partida.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como executar o projeto
+
+É necessário ter o Node.js instalado.
+
+1. Clone o repositório:
+   `git clone https://github.com/joaoluccas8/tic-tac-toe-react.git`
+
+2. Entre na pasta:
+   `cd tic-tac-toe-react`
+
+3. Instale as dependências:
+   `npm install`
+
+4. Inicie o projeto:
+   `npm run dev`
+
+## Autor
+
+João Lucas Silverio de Santana
